@@ -61,7 +61,7 @@ namespace Dapp.Api.Data.Repositories
 
             Connection.Execute(
                 "UPDATE Devices SET DeviceTitle = @DeviceTitle WHERE DeviceId = @DeviceId",
-                new { device.DeviceTitle },
+                new { device.DeviceId, device.DeviceTitle },
                 Transaction
             );
         }
